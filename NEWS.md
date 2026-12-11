@@ -1,3 +1,9 @@
+# OptOTrials 1.1.1
+
+* The `URL` and `BugReports` fields of `DESCRIPTION` now point to the public
+  source repository, <https://github.com/yeonheepark/OptOTrials>.
+* No changes to the code; all results are identical to those of version 1.1.0.
+
 # OptOTrials 1.1.0
 
 ## Interface

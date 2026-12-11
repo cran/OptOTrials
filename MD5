@@ -1,6 +1,6 @@
-c1518d768c6f335f44f5d0f3bc78bfcf *DESCRIPTION
+757200c78a98c8b8bccc539619e2a2da *DESCRIPTION
 042fa9a4d538bf3f08829f90bc489f0c *NAMESPACE
-72e2a6fcf842425ca6f7edc4d03b4d8d *NEWS.md
+1575dd7467d8b2d094d39fa99742a9ec *NEWS.md
 7824fd1647a7824fbc84b2487f98cbff *R/Decision_rule_M.F.R
 c11b3da7489df62fbb5866035c89f1fe *R/Decision_rule_M.FS.R
 ca4290bba3f6f77eec5e6ecd08b3841a *R/Decision_rule_M_1stage.R
@@ -26,8 +26,8 @@ b0031db8075c0358ec1dbf2f3f2538cc *R/p2_fun.R
 310fe92e55ece8c416a6a4711c91891f *R/ruleFS.R
 7a2ab77efc7b36ad3d7309d24f52913d *R/theta.R
 d1c5f417697f717d19d9ea09dff0652c *R/utils-validate.R
-7879c9c44fae4ba37828f9edfa0df7fc *build/partial.rdb
-3f71c16c6e848a0502eafb5b664233b9 *build/vignette.rds
+ead068965f1985df836c3d1c7655c985 *build/partial.rdb
+7afb8808af7c0c265fe06101bf8c819c *build/vignette.rds
 28d3549fac536f0fb85e41bc990286b7 *inst/doc/OptOTrials.R
 5ed18d3c3deda50649c793a66e89837a *inst/doc/OptOTrials.Rmd
 49765cb0c77382fd3db1851cb2fbf2fb *inst/doc/OptOTrials.html
